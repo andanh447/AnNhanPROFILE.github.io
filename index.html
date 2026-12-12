@@ -762,57 +762,6 @@
       color: #1f1300;
     }
 
-    /* Thanh chỉnh link cá nhân nhỏ gọn (tùy chọn cho anh dán link thật) */
-    .link-edit-row {
-      display: none;
-      align-items: center;
-      gap: 6px;
-    }
-
-    .profile-card.editing .link-edit-row {
-      display: flex;
-    }
-
-    .link-input {
-      flex: 1;
-      min-width: 0;
-      padding: 7px 11px;
-      border-radius: 10px;
-      border: 1px solid rgba(255, 224, 194, 0.3);
-      background: rgba(0, 0, 0, 0.38);
-      color: #fffaf5;
-      font-family: inherit;
-      font-size: 12px;
-      user-select: text;
-      -webkit-user-select: text;
-    }
-
-    .profile-footer-tools {
-      margin-top: 14px;
-      padding-top: 12px;
-      border-top: 1px solid rgba(255, 255, 255, 0.12);
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 8px;
-      font-size: 11.5px;
-      color: rgba(255, 236, 220, 0.72);
-    }
-
-    .btn-text-tool {
-      appearance: none;
-      border: 1px solid rgba(255, 220, 190, 0.28);
-      background: rgba(255, 255, 255, 0.06);
-      color: #ffe8d6;
-      border-radius: 999px;
-      padding: 6px 12px;
-      font-family: inherit;
-      font-size: 11px;
-      font-weight: 700;
-      cursor: pointer;
-      touch-action: manipulation;
-    }
-
     /* Thông báo nổi khi chuyển sang App */
     #app-toast {
       position: fixed;
@@ -943,16 +892,12 @@
               </div>
               <div class="social-meta">
                 <div class="platform-name">FACEBOOK</div>
-                <div id="sub-facebook" class="platform-sub">Facebook cá nhân • Mở thẳng App</div>
               </div>
             </div>
             <button class="btn-open-app btn-fb" type="button" data-platform="facebook">
               BẤM VÀO ĐÂY
             </button>
           </div>
-          <div class="link-edit-row">
-            <input id="input-facebook" class="link-input" type="url" value="https://www.facebook.com/share/1Wf8EL2iSp/?mibextid=wwXIfr" placeholder="Dán link Facebook của anh (vd: https://www.facebook.com/...)" />
-          </div>
         </div>
 
         <!-- 2. TIKTOK -->
@@ -966,15 +911,11 @@
               </div>
               <div class="social-meta">
                 <div class="platform-name">TIKTOK</div>
-                <div id="sub-tiktok" class="platform-sub">@ennhonz_ • Mở thẳng App TikTok</div>
               </div>
             </div>
             <button class="btn-open-app btn-tt" type="button" data-platform="tiktok">
               BẤM VÀO ĐÂY
             </button>
-          </div>
-          <div class="link-edit-row">
-            <input id="input-tiktok" class="link-input" type="url" value="https://www.tiktok.com/@ennhonz_?_r=1&_t=ZS-9CAaEz1iJHQ" placeholder="Dán link TikTok của anh (vd: https://www.tiktok.com/@...)" />
           </div>
         </div>
 
@@ -989,70 +930,13 @@
               </div>
               <div class="social-meta">
                 <div class="platform-name">LOCKET</div>
-                <div id="sub-locket" class="platform-sub">ennhon278 • Mở thẳng App Locket</div>
               </div>
             </div>
             <button class="btn-open-app btn-locket" type="button" data-platform="locket">
               BẤM VÀO ĐÂY
             </button>
           </div>
-          <div class="link-edit-row">
-            <input id="input-locket" class="link-input" type="url" value="https://locket.cam/ennhon278" placeholder="Dán link Locket của anh (vd: https://locket.cam/...)" />
-          </div>
         </div>
-
-        <!-- 2. TIKTOK -->
-        <div class="social-item">
-          <div class="social-top">
-            <div class="social-brand">
-              <div class="social-icon icon-tt" aria-hidden="true">
-                <svg width="21" height="21" viewBox="0 0 24 24" fill="currentColor">
-                  <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/>
-                </svg>
-              </div>
-              <div class="social-meta">
-                <div class="platform-name">TIKTOK</div>
-                <div id="sub-tiktok" class="platform-sub">Mở thẳng ứng dụng TikTok</div>
-              </div>
-            </div>
-            <button class="btn-open-app btn-tt" type="button" data-platform="tiktok">
-              BẤM VÀO ĐÂY
-            </button>
-          </div>
-          <div class="link-edit-row">
-            <input id="input-tiktok" class="link-input" type="url" placeholder="Dán link TikTok của anh (vd: https://www.tiktok.com/@...)" />
-          </div>
-        </div>
-
-        <!-- 3. LOCKET -->
-        <div class="social-item">
-          <div class="social-top">
-            <div class="social-brand">
-              <div class="social-icon icon-locket" aria-hidden="true">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
-                  <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
-                </svg>
-              </div>
-              <div class="social-meta">
-                <div class="platform-name">LOCKET</div>
-                <div id="sub-locket" class="platform-sub">Mở thẳng ứng dụng Locket Widget</div>
-              </div>
-            </div>
-            <button class="btn-open-app btn-locket" type="button" data-platform="locket">
-              BẤM VÀO ĐÂY
-            </button>
-          </div>
-          <div class="link-edit-row">
-            <input id="input-locket" class="link-input" type="url" placeholder="Dán link Locket của anh (vd: https://locket.camera/...)" />
-          </div>
-        </div>
-      </div>
-
-      <div class="profile-footer-tools">
-        <span>Chạm "BẤM VÀO ĐÂY" để chuyển sang App</span>
-        <button id="btn-toggle-edit-links" class="btn-text-tool" type="button">
-          ✏️ Gắn link của anh
-        </button>
       </div>
     </div>
   </div>
@@ -1891,85 +1775,13 @@
       const btnOpenProfile = document.getElementById("btn-open-profile");
       const btnCloseProfile = document.getElementById("btn-close-profile");
       const profileBackdrop = document.getElementById("profile-modal-backdrop");
-      const profileCard = document.getElementById("profile-card");
-      const btnToggleEditLinks = document.getElementById("btn-toggle-edit-links");
       const appToast = document.getElementById("app-toast");
 
-      const STORAGE_KEY = "an_nhan_profile_links_v2";
-
-      const defaultLinks = {
+      const PROFILE_LINKS = {
         facebook: "https://www.facebook.com/share/1Wf8EL2iSp/?mibextid=wwXIfr",
         tiktok: "https://www.tiktok.com/@ennhonz_?_r=1&_t=ZS-9CAaEz1iJHQ",
         locket: "https://locket.cam/ennhon278"
       };
-
-      function loadSavedLinks() {
-        try {
-          const raw = localStorage.getItem(STORAGE_KEY);
-          if (!raw) return { ...defaultLinks };
-          const parsed = JSON.parse(raw);
-          return {
-            facebook: parsed.facebook || defaultLinks.facebook,
-            tiktok: parsed.tiktok || defaultLinks.tiktok,
-            locket: parsed.locket || defaultLinks.locket
-          };
-        } catch (e) {
-          return { ...defaultLinks };
-        }
-      }
-
-      const userLinks = loadSavedLinks();
-
-      const inputFb = document.getElementById("input-facebook");
-      const inputTt = document.getElementById("input-tiktok");
-      const inputLocket = document.getElementById("input-locket");
-      const subFb = document.getElementById("sub-facebook");
-      const subTt = document.getElementById("sub-tiktok");
-      const subLocket = document.getElementById("sub-locket");
-
-      function formatPlatformSubtitle(platform, url) {
-        if (platform === "facebook") {
-          return url === defaultLinks.facebook
-            ? "Facebook cá nhân • Mở thẳng App"
-            : url.replace(/^https?:\/\/(www\.)?/, "");
-        }
-        if (platform === "tiktok") {
-          const match = url.match(/tiktok\.com\/(@[^/?#]+)/i);
-          return match ? `${match[1]} • Mở thẳng App TikTok` : url.replace(/^https?:\/\/(www\.)?/, "");
-        }
-        if (platform === "locket") {
-          const match = url.match(/locket\.(?:cam|camera)\/([^/?#]+)/i);
-          return match ? `${match[1]} • Mở thẳng App Locket` : url.replace(/^https?:\/\/(www\.)?/, "");
-        }
-        return url;
-      }
-
-      function syncLinkInputsUI() {
-        inputFb.value = userLinks.facebook;
-        inputTt.value = userLinks.tiktok;
-        inputLocket.value = userLinks.locket;
-
-        subFb.textContent = formatPlatformSubtitle("facebook", userLinks.facebook);
-        subTt.textContent = formatPlatformSubtitle("tiktok", userLinks.tiktok);
-        subLocket.textContent = formatPlatformSubtitle("locket", userLinks.locket);
-      }
-
-      function saveUserLinks() {
-        userLinks.facebook = inputFb.value.trim() || defaultLinks.facebook;
-        userLinks.tiktok = inputTt.value.trim() || defaultLinks.tiktok;
-        userLinks.locket = inputLocket.value.trim() || defaultLinks.locket;
-        try {
-          localStorage.setItem(STORAGE_KEY, JSON.stringify(userLinks));
-        } catch (e) {}
-        syncLinkInputsUI();
-      }
-
-      syncLinkInputsUI();
-
-      [inputFb, inputTt, inputLocket].forEach((inp) => {
-        inp.addEventListener("change", saveUserLinks);
-        inp.addEventListener("blur", saveUserLinks);
-      });
 
       let toastTimer = null;
       function showToast(msg) {
@@ -1982,10 +1794,11 @@
         }, 2800);
       }
 
-      // Chuyển hẳn sang ứng dụng Facebook, TikTok (@ennhonz_), Locket (ennhon278)
+      // Chuyển hẳn sang ứng dụng Facebook, TikTok, Locket
       function openDirectToApp(platform) {
-        saveUserLinks();
-        const webUrl = userLinks[platform] || defaultLinks[platform];
+        const webUrl = PROFILE_LINKS[platform];
+        if (!webUrl) return;
+
         const isAndroid = /Android/i.test(navigator.userAgent);
         const isIOS = /iPhone|iPad|iPod/i.test(navigator.userAgent);
 
@@ -2003,9 +1816,8 @@
             appSchemeUrl = `fb://facewebmodal/f?href=${encodeURIComponent(webUrl)}`;
           }
         } else if (platform === "tiktok") {
-          label = "TikTok (@ennhonz_)";
-          const handleMatch = webUrl.match(/tiktok\.com\/@([^/?#]+)/i);
-          const username = handleMatch ? handleMatch[1] : "ennhonz_";
+          label = "TikTok";
+          const username = "ennhonz_";
           if (isAndroid) {
             const cleanNoProto = webUrl.replace(/^https?:\/\//i, "");
             appSchemeUrl = `intent://${cleanNoProto}#Intent;scheme=https;package=com.ss.android.ugc.trill;S.browser_fallback_url=${encodeURIComponent(webUrl)};end`;
@@ -2014,8 +1826,7 @@
             secondarySchemeUrl = `tiktok://user/profile/${username}`;
           }
         } else if (platform === "locket") {
-          label = "Locket (ennhon278)";
-          // Universal Link https://locket.cam/ennhon278 tự động bật thẳng ứng dụng Locket Widget trên iOS & Android
+          label = "Locket";
           useUniversalLinkDirect = true;
           appSchemeUrl = webUrl;
         }
@@ -2061,15 +1872,6 @@
       profileBackdrop.addEventListener("click", (e) => {
         if (e.target === profileBackdrop) {
           profileBackdrop.classList.remove("open");
-        }
-      });
-
-      btnToggleEditLinks.addEventListener("click", () => {
-        const isEditing = profileCard.classList.toggle("editing");
-        btnToggleEditLinks.textContent = isEditing ? "✅ Lưu link" : "✏️ Gắn link của anh";
-        if (!isEditing) {
-          saveUserLinks();
-          showToast("✅ Đã lưu link cá nhân của AN NHAN!");
         }
       });
 
